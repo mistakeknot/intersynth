@@ -161,11 +161,13 @@ All 15 hooks.json files found on disk have a proper `"hooks"` top-level key with
 
 ```json
 "env": {
-  "EXA_API_KEY": "eba9629f-75e9-467c-8912-a86b3ea8d678"
+  "EXA_API_KEY": "${EXA_API_KEY}"
 }
 ```
 
 This should be changed to `"${EXA_API_KEY}"` like interflux does, referencing an environment variable instead.
+
+> Redaction note: the audit originally quoted the literal key found in that `plugin.json`. That key has since been rotated and the literal is replaced above by the environment reference `${EXA_API_KEY}` (set `EXA_API_KEY` in the environment; never commit a value).
 
 ---
 

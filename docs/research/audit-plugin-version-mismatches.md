@@ -161,7 +161,7 @@ All 15 hooks.json files found on disk have a proper `"hooks"` top-level key with
 
 ```json
 "env": {
-  "EXA_API_KEY": "eba9629f-75e9-467c-8912-a86b3ea8d678"
+  "EXA_API_KEY": "<REDACTED>"
 }
 ```
 
